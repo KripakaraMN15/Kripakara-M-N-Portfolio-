@@ -180,21 +180,21 @@ Hi, I'm Kripakara, an Software engineer building multi-agent LLM systems and AI 
           </div>
 
           {/* Right Column: Hero Portrait */}
-          <div className="col-span-12 lg:col-span-5 flex justify-center lg:justify-end items-end pt-4 lg:pt-0">
+          <div className="col-span-12 lg:col-span-5 flex justify-center lg:justify-end items-end pt-8 lg:pt-0">
             <div className="relative w-full max-w-sm sm:max-w-md lg:max-w-lg">
               <img
-                src="/Hero-portrait.png"
+                src="/portrait.png"
                 alt="Kripakara M. N. - Portrait"
-                className="w-full h-auto object-cover select-none pointer-events-none"
+                className="w-full h-auto object-cover select-none pointer-events-none scale-[1.2] origin-center"
                 style={{
                   mixBlendMode: 'multiply',
-                  filter: 'brightness(1.12) contrast(1.05)',
+                  filter: 'grayscale(100%) brightness(1.06) contrast(1.08)',
                   maskImage:
-                    'linear-gradient(to right, transparent 0%, black 20%), linear-gradient(to bottom, transparent 0%, black 20%, black 82%, transparent 100%)',
+                    'linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%), linear-gradient(to bottom, black 0%, black 74%, transparent 100%)',
                   WebkitMaskImage:
-                    'linear-gradient(to right, transparent 0%, black 20%), linear-gradient(to bottom, transparent 0%, black 20%, black 82%, transparent 100%)',
+                    'linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%), linear-gradient(to bottom, black 0%, black 74%, transparent 100%)',
                   maskComposite: 'intersect',
-                  WebkitMaskComposite: 'destination-in',
+                  WebkitMaskComposite: 'source-in',
                 }}
               />
             </div>
